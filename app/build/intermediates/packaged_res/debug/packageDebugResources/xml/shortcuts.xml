@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="view_profile"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_profile"
+        android:shortcutShortLabel="@string/shortcut_view_short"
+        android:shortcutLongLabel="@string/shortcut_view_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.example.profilmahasiswa"
+            android:targetClass="com.example.profilmahasiswa.MainActivity">
+            <extra android:name="shortcut" android:value="view" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="edit_profile"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_edit"
+        android:shortcutShortLabel="@string/shortcut_edit_short"
+        android:shortcutLongLabel="@string/shortcut_edit_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.example.profilmahasiswa"
+            android:targetClass="com.example.profilmahasiswa.MainActivity">
+            <extra android:name="shortcut" android:value="edit" />
+        </intent>
+    </shortcut>
+</shortcuts>

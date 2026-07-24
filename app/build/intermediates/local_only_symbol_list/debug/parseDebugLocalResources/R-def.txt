@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+color colorOrange
+color colorPrimary
+color colorPrimaryonContainer
+color colorSecondary
+color colorSubmit
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_shortcut_edit
+drawable ic_shortcut_profile
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string shortcut_edit_long
+string shortcut_edit_short
+string shortcut_view_long
+string shortcut_view_short
+style Theme.ProfilMahasiswa
+xml shortcuts

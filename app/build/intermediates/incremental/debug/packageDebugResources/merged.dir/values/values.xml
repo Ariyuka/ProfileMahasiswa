@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorOrange">#F44336</color>
+    <color name="colorPrimary">#1F2A44</color>
+    <color name="colorPrimaryonContainer">#F7F3E8</color>
+    <color name="colorSecondary">#1F2A44</color>
+    <color name="colorSubmit">#4CAF50</color>
+    <string name="app_name">Profil Mahasiswa</string>
+    <string name="shortcut_edit_long">Edit Data Profil Mahasiswa</string>
+    <string name="shortcut_edit_short">Edit Profil</string>
+    <string name="shortcut_view_long">Buka Profil Mahasiswa</string>
+    <string name="shortcut_view_short">Lihat Profil</string>
+    <style name="Theme.ProfilMahasiswa" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

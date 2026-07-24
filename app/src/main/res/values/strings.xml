@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Profil Mahasiswa</string>
+    <string name="shortcut_view_short">Lihat Profil</string>
+    <string name="shortcut_view_long">Buka Profil Mahasiswa</string>
+    <string name="shortcut_edit_short">Edit Profil</string>
+    <string name="shortcut_edit_long">Edit Data Profil Mahasiswa</string>
+</resources>

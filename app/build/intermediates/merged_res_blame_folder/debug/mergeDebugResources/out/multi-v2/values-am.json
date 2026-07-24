@@ -4,7 +4,7 @@
             "outputFile": "com.example.profilmahasiswa.app-mergeDebugResources-48:/values-am/values-am.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\extris\\.gradle\\caches\\9.0.0\\transforms\\057d02fc5ff9ca0e3ffe32b67d0902ff\\transformed\\jetified-ui-release\\res\\values-am\\values-am.xml",
+                    "source": "C:\\Users\\extris\\.gradle\\caches\\8.10.2\\transforms\\45658fce3e6d739e50d09fa86ec69b1c\\transformed\\jetified-ui-release\\res\\values-am\\values-am.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -21,24 +21,24 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\extris\\.gradle\\caches\\9.0.0\\transforms\\88b26a936d6fe23fb2350a19cc810776\\transformed\\core-1.15.0\\res\\values-am\\values-am.xml",
+                    "source": "C:\\Users\\extris\\.gradle\\caches\\8.10.2\\transforms\\585d365ba97920d0b18b384dc113ca74\\transformed\\jetified-foundation-release\\res\\values-am\\values-am.xml",
                     "from": {
-                        "startLines": "2,3,4,5,6,7,8,9",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,148,248,345,444,540,642,742",
-                        "endColumns": "92,99,96,98,95,101,99,100",
-                        "endOffsets": "143,243,340,439,535,637,737,838"
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,142",
+                        "endColumns": "86,85",
+                        "endOffsets": "137,223"
                     },
                     "to": {
-                        "startLines": "2,3,4,5,6,7,8,81",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "105,198,298,395,494,590,692,7873",
-                        "endColumns": "92,99,96,98,95,101,99,100",
-                        "endOffsets": "193,293,390,489,585,687,787,7969"
+                        "startLines": "85,86",
+                        "startColumns": "4,4",
+                        "startOffsets": "8235,8322",
+                        "endColumns": "86,85",
+                        "endOffsets": "8317,8403"
                     }
                 },
                 {
-                    "source": "C:\\Users\\extris\\.gradle\\caches\\9.0.0\\transforms\\9da06c33f8dd3c0be3c89da8cf18b9be\\transformed\\jetified-material3-release\\res\\values-am\\values-am.xml",
+                    "source": "C:\\Users\\extris\\.gradle\\caches\\8.10.2\\transforms\\19147cadb36b3793141bce32c3cc10ae\\transformed\\jetified-material3-release\\res\\values-am\\values-am.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -55,20 +55,20 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\extris\\.gradle\\caches\\9.0.0\\transforms\\aa01aecebc85461f23c6eee546e1a7c4\\transformed\\jetified-foundation-release\\res\\values-am\\values-am.xml",
+                    "source": "C:\\Users\\extris\\.gradle\\caches\\8.10.2\\transforms\\8d9b2ba1075d309cadb8bbe0dad49121\\transformed\\core-1.15.0\\res\\values-am\\values-am.xml",
                     "from": {
-                        "startLines": "2,3",
-                        "startColumns": "4,4",
-                        "startOffsets": "55,142",
-                        "endColumns": "86,85",
-                        "endOffsets": "137,223"
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,148,248,345,444,540,642,742",
+                        "endColumns": "92,99,96,98,95,101,99,100",
+                        "endOffsets": "143,243,340,439,535,637,737,838"
                     },
                     "to": {
-                        "startLines": "85,86",
-                        "startColumns": "4,4",
-                        "startOffsets": "8235,8322",
-                        "endColumns": "86,85",
-                        "endOffsets": "8317,8403"
+                        "startLines": "2,3,4,5,6,7,8,81",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "105,198,298,395,494,590,692,7873",
+                        "endColumns": "92,99,96,98,95,101,99,100",
+                        "endOffsets": "193,293,390,489,585,687,787,7969"
                     }
                 }
             ]

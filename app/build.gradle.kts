@@ -23,7 +23,7 @@ android {
             isMinifyEnabled = false //minimize all file compilation before upload to playstore
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
-                "proguard-rules.pro"
+                "proguard-rules.pro",
             )
         }
     }
@@ -66,7 +66,7 @@ dependencies {
     implementation(libs.coil.compose)
 
     // Material Icons Extended (opsional, untuk icon tambahan)
-    implementation("androidx.compose.material:material-icons-extended")
+    implementation(libs.androidx.material.icons.extended)
 
     // Debug tools
     debugImplementation(libs.androidx.ui.tooling)
@@ -76,6 +76,5 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
-    androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.ui.test.junit4)
 }

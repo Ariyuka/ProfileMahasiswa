@@ -26,12 +26,10 @@
         android:label="Profil Mahasiswa"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:testOnly="true"
         android:theme="@style/Theme.ProfilMahasiswa" >
         <activity
             android:name="com.example.profilmahasiswa.MainActivity"
             android:exported="true"
-            android:label="Profil Mahasiswa"
             android:launchMode="singleTop"
             android:theme="@style/Theme.ProfilMahasiswa" >
             <intent-filter>

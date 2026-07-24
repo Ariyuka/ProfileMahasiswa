@@ -18,14 +18,12 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
-import com.example.profilmahasiswa.R
 import com.example.profilmahasiswa.ProfileViewModel
 import com.example.profilmahasiswa.ui.theme.ProfilMahasiswaTheme
 
@@ -51,7 +49,7 @@ import com.example.profilmahasiswa.ui.theme.ProfilMahasiswaTheme
 @Composable
 fun ProfileScreen(
     viewModel: ProfileViewModel,
-    onNavigateToEdit: () -> Unit
+    onNavigateToEdit: () -> Unit,
 ) {
     // ============================================
     // STATE MANAGEMENT
@@ -235,7 +233,8 @@ fun ProfilePhotoSection(imageUri: android.net.Uri?) {
             modifier = Modifier
                 .size(120.dp)                              // Ukuran 120x120 dp
                 .clip(CircleShape)                         // Crop menjadi lingkaran
-                .background(                               // Background gradient
+                .background(
+                    // Background gradient
                     Brush.linearGradient(
                         colors = listOf(
                             MaterialTheme.colorScheme.primaryContainer,
@@ -243,7 +242,8 @@ fun ProfilePhotoSection(imageUri: android.net.Uri?) {
                         ),
                     ),
                 )
-                .border(                                   // Border lingkaran
+                .border(
+                    // Border lingkaran
                     width = 3.dp,
                     color = MaterialTheme.colorScheme.primary,
                     shape = CircleShape,

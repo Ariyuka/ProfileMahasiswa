@@ -4,7 +4,7 @@
             "outputFile": "com.example.profilmahasiswa.app-mergeDebugResources-48:/values-v21/values-v21.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\extris\\.gradle\\caches\\9.0.0\\transforms\\88b26a936d6fe23fb2350a19cc810776\\transformed\\core-1.15.0\\res\\values-v21\\values-v21.xml",
+                    "source": "C:\\Users\\extris\\.gradle\\caches\\8.10.2\\transforms\\8d9b2ba1075d309cadb8bbe0dad49121\\transformed\\core-1.15.0\\res\\values-v21\\values-v21.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,13",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4",

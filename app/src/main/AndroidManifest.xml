@@ -18,7 +18,6 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:label="Profil Mahasiswa"
             android:theme="@style/Theme.ProfilMahasiswa"
             android:launchMode="singleTop">
             <intent-filter>
